@@ -1,0 +1,13 @@
+lightgbm
+scikit-learn
+shap
+pandas
+numpy
+scipy
+statsmodels
+matplotlib
+yfinance
+simfin
+pytrends
+requests
+pyarrow
